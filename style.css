@@ -1,0 +1,65 @@
+body {
+  background: #e8e5df;
+  font-family: Arial;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 100px;
+}
+
+.card {
+  background: #f4f2ee;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 0 10px #ccc;
+}
+
+#display {
+  width: 100%;
+  height: 40px;
+  margin-bottom: 10px;
+  font-size: 18px;
+  text-align: right;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 60px);
+  gap: 5px;
+}
+
+button {
+  height: 40px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.equal {
+  background: #a8d5a2;
+}
+
+.clear {
+  background: #f2a6a6;
+}
+
+.start {
+  background: #a8d5a2;
+}
+
+.pause {
+  background: #f2d6a6;
+}
+
+.reset {
+  background: #f2a6a6;
+}
+
+.timer-btns button {
+  margin: 5px;
+  padding: 8px 12px;
+}
